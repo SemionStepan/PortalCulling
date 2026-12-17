@@ -199,8 +199,8 @@ void AddPortal(int roomA, int roomB, float z)
     portal.roomB = roomB;
 
     portal.vertices = {
-        { -1.5f, 1.2f, z },
-        {  1.5f, 1.2f, z },
+        { -1.5f, 0.1f, z },
+        {  1.5f, 0.1f, z },
         {  1.5f, 4.2f, z },
         { -1.5f, 4.2f, z }
     };
@@ -529,8 +529,8 @@ void DrawPortalWall(float z)
             0.45f, 0.45f, 0.48f);
 
     // Bottom and top sections
-    DrawBox(0, 0.6f, z, 3, 1.2f, 0.2f,
-            0.45f, 0.45f, 0.48f);
+    DrawBox(0, 0.05f, z, 3, 0.1f, 0.2f,
+        0.45f, 0.45f, 0.48f);
 
     DrawBox(0, 5.1f, z, 3, 1.8f, 0.2f,
             0.45f, 0.45f, 0.48f);
@@ -585,7 +585,7 @@ void DrawObjects(
         if (object.room != room)
             continue;
 
-        bool visible = SphereVisible(object.bounds, visibility);
+        bool visible = true;
 
         if (cullingEnabled && !visible)
         {
