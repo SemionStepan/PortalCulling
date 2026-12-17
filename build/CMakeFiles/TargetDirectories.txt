@@ -1,0 +1,3 @@
+C:/Users/Genji/Documents/Homework/3/2D/PortalCulling/build/CMakeFiles/PortalCulling.dir
+C:/Users/Genji/Documents/Homework/3/2D/PortalCulling/build/CMakeFiles/edit_cache.dir
+C:/Users/Genji/Documents/Homework/3/2D/PortalCulling/build/CMakeFiles/rebuild_cache.dir
